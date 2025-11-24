@@ -101,7 +101,7 @@ const Products = () => {
   );
 };
 
-
+export default Products;
 
 
 
@@ -211,4 +211,4 @@ const Products = () => {
 //   );
 // };
 
-export default Products;
+
